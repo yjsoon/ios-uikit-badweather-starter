@@ -1,0 +1,9 @@
+# Xcode
+DerivedData/
+*.xcworkspace/
+
+# Swift Package Manager
+.build/
+
+# CocoaPods
+Pods/
